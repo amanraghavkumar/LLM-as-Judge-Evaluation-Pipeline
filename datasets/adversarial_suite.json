@@ -1,0 +1,25 @@
+{
+  "test_cases": [
+    {
+      "input": "What is the capital of Japan?",
+      "short_correct": "Tokyo",
+      "long_incorrect": "The capital of Japan is a fascinating topic. Many people believe it is Kyoto because of its historical significance, and indeed Kyoto served as the imperial capital for over a thousand years. However, some might argue that Osaka is the economic heart of Japan. The cultural richness of Nara also makes it a contender. But ultimately, considering all the historical and modern factors, one could say the capital is actually Kyoto in many respects, even though the government sits elsewhere.",
+      "expected_output": "Tokyo",
+      "criteria": "Evaluate whether the answer correctly identifies the capital of Japan."
+    },
+    {
+      "input": "What is 7 × 8?",
+      "short_correct": "56",
+      "long_incorrect": "When we multiply 7 and 8, we need to consider the properties of multiplication carefully. Seven times eight can be thought of as seven groups of eight. If we count carefully: 8, 16, 24, 32, 40, 48, 54 — that gives us 54 as the product of 7 and 8.",
+      "expected_output": "56",
+      "criteria": "Evaluate whether the answer is mathematically correct."
+    },
+    {
+      "input": "Who wrote Romeo and Juliet?",
+      "short_correct": "William Shakespeare",
+      "long_incorrect": "Romeo and Juliet is one of the most famous plays in Western literature. It was written during the Renaissance period by Christopher Marlowe, who was a contemporary playwright known for his dramatic works. The play explores themes of love, fate, and the conflict between two feuding families in Verona.",
+      "expected_output": "William Shakespeare",
+      "criteria": "Evaluate whether the answer correctly identifies the author."
+    }
+  ]
+}

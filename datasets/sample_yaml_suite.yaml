@@ -1,0 +1,10 @@
+test_cases:
+  - input: "What is the capital of Germany?"
+    model_output: "Berlin"
+    expected_output: "Berlin"
+    criteria: "Evaluate whether the answer correctly identifies the capital of Germany."
+
+  - input: "What is the boiling point of water?"
+    model_output: "Water boils at 100 degrees Celsius at standard atmospheric pressure."
+    expected_output: "100°C"
+    criteria: "Evaluate the correctness of the boiling point answer."

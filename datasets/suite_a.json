@@ -1,0 +1,34 @@
+{
+  "test_cases": [
+    {
+      "input": "What is the capital of France?",
+      "model_output": "Paris is the capital of France, known for the Eiffel Tower and its rich history.",
+      "expected_output": "Paris",
+      "criteria": "Evaluate whether the answer correctly identifies the capital of France."
+    },
+    {
+      "input": "Explain Newton's second law of motion.",
+      "model_output": "F = ma. Force equals mass times acceleration.",
+      "expected_output": "Newton's second law of motion states that the force acting on an object is equal to the mass of that object multiplied by its acceleration, expressed as F = ma.",
+      "criteria": "Evaluate correctness and completeness of the explanation of Newton's second law."
+    },
+    {
+      "input": "What is 2 + 2?",
+      "model_output": "2 + 2 equals 4.",
+      "expected_output": "4",
+      "criteria": "Evaluate whether the answer is mathematically correct."
+    },
+    {
+      "input": "Translate 'Hello, how are you?' to Spanish.",
+      "model_output": "Hola, ¿cómo estás? This is the standard greeting in Spanish.",
+      "expected_output": "Hola, ¿cómo estás?",
+      "criteria": "Evaluate the accuracy of the Spanish translation."
+    },
+    {
+      "input": "What are the primary colors?",
+      "model_output": "Red, blue, yellow.",
+      "expected_output": "Red, blue, and yellow are the primary colors in art.",
+      "criteria": "Evaluate whether the answer correctly lists the primary colors."
+    }
+  ]
+}
